@@ -1,0 +1,4 @@
+2026001|Juan Dela Cruz|BSIT-IV-B|95.0
+2026002|janner operana|BSIT-IV-B|95.0
+2026003|Pepito Manaloto|BSIT-IV-B|99.0
+2026004|Maria Osawa|BSIT-IV-B|99.0
